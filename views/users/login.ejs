@@ -1,0 +1,38 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+  <div class="row mt-3">
+    <div class="col-8 offset-2">
+      <h3 class="col-8 offset-2">Login for WanderLust</h3>
+      <form
+        action="/login"
+        method="POST"
+      >
+        <div>
+          <label for="username" class="form-label">Username</label>
+          <input
+            type="text"
+            name="username"
+            id ="username"
+            placeholder="Enter Username"
+            class="form-control"
+            required
+          />
+        </div>
+        <br>
+         <div>
+          <label for="password" class="form-label">Password</label>
+          <input
+            type="Password"
+            name="password"
+            id ="password"
+            placeholder="Enter Password"
+            class="form-control"
+            required
+          />
+        </div>
+        <br>
+        <button class="btn btn-success">Login</button>
+      </form>
+    </div>
+  </div>
+</body>
